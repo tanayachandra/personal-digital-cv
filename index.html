@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portofolio dan CV digital Tanaya Chandra Kumala — mahasiswa D-IV Teknik Telekomunikasi Politeknik Negeri Semarang dengan pengalaman magang jaringan (MikroTik, VLAN, fiber optic), sertifikasi Cisco CCNA, dan pengalaman organisasi."
+  />
+  <meta name="theme-color" content="#160d0a" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tanaya Chandra Kumala — Digital Portfolio & CV" />
+  <meta property="og:description" content="Mahasiswa D-IV Teknik Telekomunikasi Polines. Jaringan komputer, MikroTik, fiber optic, dan Cisco CCNA." />
+  <meta property="og:image" content="assets/profil.jpeg" />
+  <title>Tanaya Chandra Kumala — Digital Portfolio & CV</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!--
+    Font:
+    - Fraunces          → judul & aksen italic (serif modern yang hangat)
+    - Plus Jakarta Sans → teks isi (bersih & mudah dibaca)
+    - DM Mono           → label kecil, angka, & detail "teknis" (cocok untuk tema telekomunikasi)
+  -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Ambient background -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="organic-blob blob-rose"></div>
+    <div class="organic-blob blob-peach"></div>
+    <div class="organic-blob blob-mocha"></div>
+    <div class="noise-overlay"></div>
+  </div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#about">Lewati ke konten utama</a>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Kembali ke beranda">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/favicon.svg" alt="" width="32" height="32" />
+        </span>
+        <span class="brand-text" id="nav-brand-name">Personal CV</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-nav="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-nav="about">About</a></li>
+          <li><a href="#education" class="nav-link" data-nav="education">Education</a></li>
+          <li><a href="#skills" class="nav-link" data-nav="skills">Skills</a></li>
+          <li><a href="#experience" class="nav-link" data-nav="experience">Experience</a></li>
+          <li><a href="#projects" class="nav-link" data-nav="projects">Projects</a></li>
+          <li><a href="#certificates" class="nav-link" data-nav="certificates">Certificates</a></li>
+          <li><a href="#contact" class="nav-link nav-cta" data-nav="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="hamburger-btn"
+        id="hamburger-btn"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Navigasi seluler">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link active" data-nav="home">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link" data-nav="about">About</a></li>
+          <li><a href="#education" class="mobile-nav-link" data-nav="education">Education</a></li>
+          <li><a href="#skills" class="mobile-nav-link" data-nav="skills">Skills</a></li>
+          <li><a href="#experience" class="mobile-nav-link" data-nav="experience">Experience</a></li>
+          <li><a href="#projects" class="mobile-nav-link" data-nav="projects">Projects</a></li>
+          <li><a href="#certificates" class="mobile-nav-link" data-nav="certificates">Certificates</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-nav="contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== 1. HOME ===================== -->
+    <section id="home" class="hero" data-nav-target="home">
+      <div class="hero-bg-text" aria-hidden="true">PORTFOLIO</div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+
+          <p class="hero-badge reveal" data-delay="40" id="hero-badge" hidden></p>
+          <p class="hero-hello reveal" data-delay="80">Halo, saya</p>
+          <h1 class="hero-name reveal" data-delay="140" id="hero-name">[Nama Lengkap]</h1>
+
+          <p class="hero-role reveal" data-delay="200">
+            <span class="hero-role-static" id="hero-field">[Bidang]</span>
+          </p>
+
+          <p class="hero-lead reveal" data-delay="260" id="hero-description">[Deskripsi singkat]</p>
+
+          <div class="hero-cta-row reveal" data-delay="320">
+            <!-- Dibuka di tab baru (viewer PDF browser), tidak mengunduh -->
+            <a href="assets/CV-Tanaya-Chandra-Kumala.pdf" class="btn btn-primary" id="hero-cv-btn"
+              target="_blank" rel="noopener" aria-label="Lihat CV (PDF, dibuka di tab baru)">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="8" x2="16" y1="13" y2="13"></line>
+                <line x1="8" x2="16" y1="17" y2="17"></line>
+              </svg>
+              <span>Lihat CV</span>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>Hubungi Saya</span>
+            </a>
+            <a href="#experience" class="btn btn-ghost">
+              <span>Lihat Pengalaman</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+
+          <dl class="hero-stats reveal" data-delay="400" id="hero-stats">
+            <!-- Diisi dari js/cv-data.js -->
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal" data-delay="200">
+          <div class="signal-rings" aria-hidden="true">
+            <span class="signal-ring"></span>
+            <span class="signal-ring"></span>
+            <span class="signal-ring"></span>
+          </div>
+          <div class="portrait-aura" aria-hidden="true"></div>
+
+          <figure class="hero-organic-frame">
+            <img src="assets/profil.jpeg" alt="Foto profil" id="hero-avatar" width="2000" height="3000" fetchpriority="high" decoding="async" />
+          </figure>
+
+          <div id="hero-chips">
+            <!-- Chip melayang, diisi dari js/cv-data.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 2. ABOUT ===================== -->
+    <section id="about" class="section section-cocoa" data-nav-target="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Personal Identity</span>
+          <h2 class="section-title">Tentang <em>saya</em></h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-narrative reveal">
+            <p class="about-statement" id="about-statement"></p>
+            <div class="about-paragraphs" id="about-paragraphs"></div>
+            <div class="about-facts" id="about-facts"></div>
+          </div>
+
+          <aside class="about-pillars" id="about-pillars" aria-label="Identitas personal">
+            <!-- 4 kartu: Minat, Karakter, Bidang yang Ingin Dikembangkan, Tujuan Karier -->
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. EDUCATION ===================== -->
+    <section id="education" class="section section-espresso" data-nav-target="education">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Academic Journey</span>
+          <h2 class="section-title">Pendidikan</h2>
+        </div>
+
+        <div class="education-timeline" id="education-list"></div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. SKILLS ===================== -->
+    <section id="skills" class="section section-mocha" data-nav-target="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Capabilities</span>
+          <h2 class="section-title">Keahlian <em>&amp; kemampuan</em></h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skills-panel reveal">
+            <div class="skills-panel-head">
+              <span class="skills-panel-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <h3>Hard Skills</h3>
+            </div>
+            <ul class="hard-skill-list" id="hard-skills-list"></ul>
+          </div>
+
+          <div class="skills-panel reveal" data-delay="120">
+            <div class="skills-panel-head">
+              <span class="skills-panel-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+                </svg>
+              </span>
+              <h3>Soft Skills</h3>
+            </div>
+            <ul class="soft-skill-grid" id="soft-skills-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. EXPERIENCE ===================== -->
+    <section id="experience" class="section section-cocoa" data-nav-target="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Internship, Organization &amp; Training</span>
+          <h2 class="section-title">Pengalaman</h2>
+        </div>
+
+        <div class="exp-tabs reveal" id="exp-tabs" role="tablist" aria-label="Kategori pengalaman"></div>
+        <div class="exp-panels" id="experience-list"></div>
+      </div>
+    </section>
+
+    <!-- ===================== 5b. PROJECTS ===================== -->
+    <section id="projects" class="section section-mocha" data-nav-target="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Selected Works</span>
+          <h2 class="section-title">Project &amp; <em>Praktikum</em></h2>
+        </div>
+        <div class="project-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== 6. CERTIFICATES ===================== -->
+    <section id="certificates" class="section section-espresso" data-nav-target="certificates">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Credentials</span>
+          <h2 class="section-title">Sertifikat</h2>
+        </div>
+
+        <div class="certificates-gallery" id="certificates-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== 7. CONTACT ===================== -->
+    <section id="contact" class="section section-contact" data-nav-target="contact">
+      <div class="contact-ring" aria-hidden="true"></div>
+      <div class="container">
+        <div class="contact-wrapper">
+          <div class="contact-main reveal">
+            <span class="section-kicker">Get in Touch</span>
+            <h2 class="contact-title">
+              Mari terhubung &amp; <em>berkolaborasi.</em>
+            </h2>
+            <p class="contact-intro" id="contact-intro"></p>
+
+            <div class="contact-actions">
+              <a href="mailto:email.anda@contoh.com" class="btn btn-primary" id="contact-mailto-btn">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>Kirim Email</span>
+              </a>
+              <a href="assets/CV-Tanaya-Chandra-Kumala.pdf" class="btn btn-outline" target="_blank" rel="noopener">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                </svg>
+                <span>Lihat CV</span>
+              </a>
+              <button type="button" class="btn btn-outline" id="copy-email-btn">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                </svg>
+                <span>Salin Email</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-cards reveal" data-delay="140" id="contact-links-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/favicon.svg" alt="" width="24" height="24" />
+        <span id="footer-owner">[Nama Lengkap]</span>
+      </div>
+
+      <nav class="footer-links" aria-label="Navigasi footer">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+        <a href="assets/CV-Tanaya-Chandra-Kumala.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+      </nav>
+
+      <p class="footer-copy">
+        &copy; <span id="current-year"></span> <span id="footer-copy-name">[Nama Lengkap]</span>
+      </p>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Kembali ke atas" title="Kembali ke atas">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 15-6-6-6 6"></path></svg>
+  </button>
+
+  <!-- Certificate Lightbox -->
+  <div
+    class="lightbox-backdrop"
+    id="certificate-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    hidden
+  >
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Tutup tampilan sertifikat">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+      <div class="lightbox-image-stage"><img id="lightbox-image" src="" alt="" /></div>
+      <div class="lightbox-caption">
+        <div>
+          <span class="lightbox-issuer" id="lightbox-issuer"></span>
+          <h3 class="lightbox-title" id="lightbox-title"></h3>
+        </div>
+        <span class="lightbox-date" id="lightbox-date"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/cv-data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
